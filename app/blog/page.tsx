@@ -16,10 +16,14 @@ export const metadata: Metadata = {
     "vedic puja vidhi articles",
     "hindu astrology ujjain",
   ],
+  alternates: {
+    canonical: "/blog",
+  },
   openGraph: {
     title: "पूजन एवं ज्योतिष ब्लॉग | आचार्य राघव गुरु जी – उज्जैन",
     description:
       "पूजा-पाठ, वैदिक परंपराओं, ज्योतिष एवं उज्जैन से जुड़े पंडित पूजा उज्जैन के नवीनतम Medium लेख पढ़ें।",
+    url: "/blog",
     locale: "hi_IN",
   },
 };

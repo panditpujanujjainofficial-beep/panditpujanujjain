@@ -19,10 +19,14 @@ export const metadata: Metadata = {
     "angareshwar mahadev temple photos",
     "acharya raghav guru ji photos",
   ],
+  alternates: {
+    canonical: "/gallery",
+  },
   openGraph: {
     title: "सभी चित्र | पंडित पूजा उज्जैन",
     description:
       "गुरु जी, वैदिक पूजन, अंगारेश्वर महादेव अभिषेक एवं अनुष्ठानों के सभी उपलब्ध चित्र देखें।",
+    url: "/gallery",
     locale: "hi_IN",
   },
 };

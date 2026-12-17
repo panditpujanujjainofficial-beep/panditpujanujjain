@@ -17,10 +17,14 @@ export const metadata: Metadata = {
     "puja samagri list",
     "vedic rituals preparation guide",
   ],
+  alternates: {
+    canonical: "/guide",
+  },
   openGraph: {
     title: "पूजन गाइड एवं विषय सूची | आचार्य राघव गुरु जी",
     description:
       "सभी पूजन की विषय सूची, विधि, सामग्री एवं उज्जैन आने से पहले की तैयारी जानें।",
+    url: "/guide",
     locale: "hi_IN",
   },
 };
