@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://panditpujaujjain.com/sitemap.xml",
+    sitemap: "https://panditpujanujjain.com/sitemap.xml",
   };
 }
