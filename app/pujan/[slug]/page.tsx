@@ -37,11 +37,16 @@ export async function generateMetadata({params}:Props):Promise<Metadata> {
       "वैदिक पूजन उज्जैन",
       "ujjain puja booking",
     ],
+    alternates: {
+      canonical: `/pujan/${slug}`,
+    },
     openGraph: {
       title: `${current.title} उज्जैन | आचार्य राघव गुरु जी`,
       description: current.description,
+      url: `/pujan/${slug}`,
       type: "article",
       locale: "hi_IN",
+      images: [{ url: current.image }],
     },
   };
 }

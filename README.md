@@ -11,6 +11,7 @@ Hindi website for आचार्य राघव गुरु जी, featuring
 - Contact details with phone, alternative number, WhatsApp, temple address, and directions.
 - Medium blog with three latest articles on the homepage and up to ten on `/blog`.
 - Custom maroon-and-gold diya SVG favicon, ICO fallback, and Apple touch icon.
+- SEO: per-page metadata, canonical URLs, generated `/sitemap.xml` and `/robots.txt`, and `ProfessionalService` JSON-LD structured data.
 
 ## Stack
 
@@ -77,7 +78,9 @@ Run the production server after the build completes. Deploy to hosting that supp
 | `lib/medium.ts` | Medium profile, RSS feed URL, post limit, and server cache settings |
 | `lib/medium-feed.ts` | RSS parsing, article sorting, and URL validation |
 | `components/pujan/blog-posts.tsx`, `app/blog.css` | Shared blog rendering and styling |
-| `app/layout.tsx` | Root layout and default metadata |
+| `app/layout.tsx` | Root layout, default metadata, `metadataBase`, and JSON-LD structured data |
+| `app/sitemap.ts` | Generates `/sitemap.xml` from static routes and all `/pujan/[slug]` pages |
+| `app/robots.ts` | Generates `/robots.txt` |
 | `public/pujan/` | Photos, generated service images, video posters, and MP4 files |
 | `public/brand/` | Brand logos and image generation prompts |
 | `app/icon.svg`, `app/favicon.ico`, `app/apple-icon.png` | Browser and device icons |
@@ -111,6 +114,14 @@ The configured profile is [@panditpujanujjainofficial](https://medium.com/@pandi
 `lib/medium-feed.ts` parses RSS into plain excerpts and permits only HTTPS Medium article links and Medium CDN images. `components/pujan/blog-posts.tsx` renders the shared feed; `app/blog.css` styles the cards.
 
 Blog images use Next.js image optimization. The allowed Medium CDN hosts are configured in `next.config.ts`; image URL validation lives in `lib/medium-feed.ts`.
+
+## SEO
+
+Production domain: `https://panditpujaujjain.com`, set as `metadataBase` in `app/layout.tsx`. Every page sets `alternates.canonical`; the root layout also emits `ProfessionalService` JSON-LD (name, address, phone) for local search.
+
+`/sitemap.xml` (`app/sitemap.ts`) and `/robots.txt` (`app/robots.ts`) are generated automatically and need no manual updates when pages are added, except new static routes should be added to the `staticRoutes` array in `app/sitemap.ts`.
+
+Getting indexed by Google also requires one-time manual setup outside this repo: verify the domain in [Google Search Console](https://search.google.com/search-console) and submit the sitemap URL, and create a Google Business Profile for the temple address for local/Maps search.
 
 ## Repository guidance
 
