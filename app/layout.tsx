@@ -5,6 +5,7 @@ import "./pujan.css";
 import "./blog.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://panditpujaujjain.com"),
   title: `${siteData.name} | M.A. ज्योतिष आचार्य | 15 वर्षों का अनुभव | उज्जैन`,
   description:
     "15 वर्षों से उज्जैन में M.A. ज्योतिष आचार्य राघव गुरु जी द्वारा कालसर्प पूजन, मंगल पूजा, बगलामुखी हवन, शनि शांति, पितृ पूजन एवं वैदिक अनुष्ठान। संपर्क: +91 62608 52654।",
@@ -77,21 +78,57 @@ export const metadata: Metadata = {
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+    },
+  },
+  alternates: {
+    canonical: "/",
   },
   openGraph: {
     title: `${siteData.name} | M.A. ज्योतिष आचार्य | 15 वर्षों का अनुभव | उज्जैन`,
     description:
       "उज्जैन में M.A. ज्योतिष आचार्य राघव गुरु जी द्वारा कालसर्प पूजन, मंगल भात पूजा, बगलामुखी हवन, महामृत्युंजय जप एवं वैदिक अनुष्ठान। संपर्क: +91 62608 52654।",
+    url: "/",
     locale: "hi_IN",
     type: "website",
     siteName: "पंडित पूजा उज्जैन - आचार्य राघव गुरु जी",
+    images: [{ url: "/panditJi.jpeg", width: 1200, height: 1500, alt: siteData.name }],
   },
+};
+
+const localBusinessJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  name: "पंडित पूजा उज्जैन - आचार्य राघव गुरु जी",
+  alternateName: "Acharya Raghav Guru Ji",
+  image: "https://panditpujaujjain.com/panditJi.jpeg",
+  url: "https://panditpujaujjain.com",
+  telephone: "+91-62608-52654",
+  priceRange: "₹₹",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Angareshwar Mahadev Mandir",
+    addressLocality: "Ujjain",
+    addressRegion: "Madhya Pradesh",
+    postalCode: "456006",
+    addressCountry: "IN",
+  },
+  areaServed: "Ujjain",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="hi" data-scroll-behavior="smooth" className="h-full antialiased">
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }}
+        />
+        {children}
+      </body>
     </html>
   );
 }
