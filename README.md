@@ -15,7 +15,7 @@ Hindi website for आचार्य राघव गुरु जी, featuring
 
 ## Stack
 
-Next.js 16.4.2 App Router, React 19.3, TypeScript, Tailwind CSS 4, shadcn/ui, and Lucide icons. See `package.json` for dependencies and scripts.
+Next.js 16.5.3 App Router, React 19.3, TypeScript, Tailwind CSS 4, shadcn/ui, and Lucide icons. See `package.json` for dependencies and scripts.
 
 ## Local development
 
