@@ -17,11 +17,16 @@ export const metadata: Metadata = {
     "acharya raghav guru ji phone number",
     "angareshwar mahadev mandir ujjain contact",
   ],
+  alternates: {
+    canonical: "/contact",
+  },
   openGraph: {
     title: "संपर्क एवं पूजन परामर्श | आचार्य राघव गुरु जी",
     description:
       "उज्जैन में पूजन एवं ज्योतिष परामर्श के लिए आचार्य राघव गुरु जी से संपर्क करें: +91 62608 52654।",
+    url: "/contact",
     locale: "hi_IN",
+    images: [{ url: "/panditJi.jpeg", width: 1200, height: 1500 }],
   },
 };
 export default function ContactPage() {

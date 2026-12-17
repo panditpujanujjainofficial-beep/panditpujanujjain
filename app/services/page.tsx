@@ -30,10 +30,14 @@ export const metadata: Metadata = {
     "vedic rituals ujjain",
     "pandit in ujjain for puja",
   ],
+  alternates: {
+    canonical: "/services",
+  },
   openGraph: {
     title: "पूजा सेवाएँ एवं अनुष्ठान | आचार्य राघव गुरु जी – उज्जैन",
     description:
       "कालसर्प, मंगल पूजन, महामृत्युंजय जप, बगलामुखी हवन सहित उज्जैन में सभी 17 पूजन एवं अनुष्ठानों की जानकारी।",
+    url: "/services",
     locale: "hi_IN",
   },
 };

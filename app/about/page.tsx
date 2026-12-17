@@ -21,11 +21,16 @@ export const metadata: Metadata = {
     "famous pandit ujjain",
     "vedic pandit in ujjain",
   ],
+  alternates: {
+    canonical: "/about",
+  },
   openGraph: {
     title: "गुरु जी का परिचय | M.A. ज्योतिष आचार्य राघव गुरु जी",
     description:
       "आचार्य राघव गुरु जी, M.A. ज्योतिष आचार्य — उज्जैन में 15 वर्षों से वैदिक पूजा-पाठ, ज्योतिष एवं धार्मिक अनुष्ठानों में समर्पित।",
+    url: "/about",
     locale: "hi_IN",
+    images: [{ url: "/panditJi.jpeg", width: 1200, height: 1500 }],
   },
 };
 export default function AboutPage() {
