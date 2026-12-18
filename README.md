@@ -117,7 +117,7 @@ Blog images use Next.js image optimization. The allowed Medium CDN hosts are con
 
 ## SEO
 
-Production domain: `https://panditpujanujjain.com`, set as `metadataBase` in `app/layout.tsx`. Every page sets `alternates.canonical`; the root layout also emits `ProfessionalService` JSON-LD (name, address, phone) for local search.
+Production domain: `https://www.panditpujanujjain.com` (the apex domain 308-redirects here), set as `metadataBase` in `app/layout.tsx`. Every page sets `alternates.canonical`; the root layout also emits `ProfessionalService` JSON-LD (name, address, phone) for local search.
 
 `/sitemap.xml` (`app/sitemap.ts`) and `/robots.txt` (`app/robots.ts`) are generated automatically and need no manual updates when pages are added, except new static routes should be added to the `staticRoutes` array in `app/sitemap.ts`.
 

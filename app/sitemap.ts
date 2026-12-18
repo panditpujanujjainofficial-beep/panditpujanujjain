@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { pujas } from "@/app/data/pujan";
 
-const baseUrl = "https://panditpujanujjain.com";
+const baseUrl = "https://www.panditpujanujjain.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = ["", "/about", "/services", "/guide", "/gallery", "/blog", "/contact"];
