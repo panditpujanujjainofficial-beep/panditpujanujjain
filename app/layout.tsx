@@ -7,7 +7,7 @@ import "./blog.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.panditpujanujjain.com"),
   verification: {
-    google: ["f0FES9JZkyPdqxwe3jcmcXfbeOiPn2YLYS9hwXhKfQQ", "vNwScdqUa8uHbyY7KBfpJsOdva2eoOtPw_9o3Zf8Olk"],
+    google: ["f0FES9JZkyPdqxwe3jcmcXfbeOiPn2YLYS9hwXhKfQQ"],
   },
   title: `${siteData.name} | M.A. ज्योतिष आचार्य | 15 वर्षों का अनुभव | उज्जैन`,
   description:
@@ -100,7 +100,9 @@ export const metadata: Metadata = {
     locale: "hi_IN",
     type: "website",
     siteName: "पंडित पूजन उज्जैन - आचार्य राघव गुरु जी",
-    images: [{ url: "/panditJi.jpeg", width: 1200, height: 1500, alt: siteData.name }],
+    images: [
+      { url: "/panditJi.jpeg", width: 1200, height: 1500, alt: siteData.name },
+    ],
   },
 };
 
@@ -124,13 +126,21 @@ const localBusinessJsonLd = {
   areaServed: "Ujjain",
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="hi" data-scroll-behavior="smooth" className="h-full antialiased">
+    <html
+      lang="hi"
+      data-scroll-behavior="smooth"
+      className="h-full antialiased"
+    >
       <body className="min-h-full flex flex-col">
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(localBusinessJsonLd),
+          }}
         />
         {children}
       </body>
