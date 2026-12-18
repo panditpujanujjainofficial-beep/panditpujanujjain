@@ -7,7 +7,7 @@ import "./blog.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.panditpujanujjain.com"),
   verification: {
-    google: "f0FES9JZkyPdqxwe3jcmcXfbeOiPn2YLYS9hwXhKfQQ",
+    google: ["f0FES9JZkyPdqxwe3jcmcXfbeOiPn2YLYS9hwXhKfQQ", "vNwScdqUa8uHbyY7KBfpJsOdva2eoOtPw_9o3Zf8Olk"],
   },
   title: `${siteData.name} | M.A. ज्योतिष आचार्य | 15 वर्षों का अनुभव | उज्जैन`,
   description:
