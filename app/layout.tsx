@@ -6,6 +6,9 @@ import "./blog.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.panditpujanujjain.com"),
+  verification: {
+    google: "f0FES9JZkyPdqxwe3jcmcXfbeOiPn2YLYS9hwXhKfQQ",
+  },
   title: `${siteData.name} | M.A. ज्योतिष आचार्य | 15 वर्षों का अनुभव | उज्जैन`,
   description:
     "15 वर्षों से उज्जैन में M.A. ज्योतिष आचार्य राघव गुरु जी द्वारा कालसर्प पूजन, मंगल पूजा, बगलामुखी हवन, शनि शांति, पितृ पूजन एवं वैदिक अनुष्ठान। संपर्क: +91 62608 52654।",
