@@ -16,11 +16,11 @@ function SiteLogo({ footer = false }: { footer?: boolean }) {
     <Link
       href="/"
       className={`pujan-brand site-logo${footer ? " footer-logo" : ""}`}
-      aria-label="पंडित पूजा उज्जैन — मुख्य पृष्ठ"
+      aria-label="पंडित पूजन उज्जैन — मुख्य पृष्ठ"
     >
       <Image
         src="/brand/panditpujanujjain-logo-hindi.png"
-        alt="पंडित पूजा उज्जैन"
+        alt="पंडित पूजन उज्जैन"
         width={2164}
         height={727}
         sizes={footer ? "180px" : "(max-width: 600px) 160px, 180px"}

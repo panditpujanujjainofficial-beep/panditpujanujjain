@@ -38,6 +38,8 @@ export const metadata: Metadata = {
     "पंडित राघव गुरु जी",
     "वैदिक पूजन उज्जैन",
     // Primary English / Hinglish Keywords
+    "pandit pujan ujjain",
+    "panditpujanujjain",
     "pandit in ujjain",
     "best pandit in ujjain",
     "famous pandit in ujjain",
@@ -69,7 +71,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "आचार्य राघव गुरु जी" }],
   creator: "आचार्य राघव गुरु जी",
-  publisher: "पंडित पूजा उज्जैन - आचार्य राघव गुरु जी",
+  publisher: "पंडित पूजन उज्जैन - आचार्य राघव गुरु जी",
   formatDetection: {
     telephone: true,
     address: true,
@@ -94,7 +96,7 @@ export const metadata: Metadata = {
     url: "/",
     locale: "hi_IN",
     type: "website",
-    siteName: "पंडित पूजा उज्जैन - आचार्य राघव गुरु जी",
+    siteName: "पंडित पूजन उज्जैन - आचार्य राघव गुरु जी",
     images: [{ url: "/panditJi.jpeg", width: 1200, height: 1500, alt: siteData.name }],
   },
 };
@@ -102,7 +104,7 @@ export const metadata: Metadata = {
 const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  name: "पंडित पूजा उज्जैन - आचार्य राघव गुरु जी",
+  name: "पंडित पूजन उज्जैन - आचार्य राघव गुरु जी",
   alternateName: "Acharya Raghav Guru Ji",
   image: "https://panditpujanujjain.com/panditJi.jpeg",
   url: "https://panditpujanujjain.com",
