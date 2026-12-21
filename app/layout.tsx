@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { siteData } from "./data/data";
+import { contactLocation } from "./data/location";
 import "./globals.css";
 import "./pujan.css";
 import "./blog.css";
@@ -71,6 +72,8 @@ export const metadata: Metadata = {
     "acharya raghav guru ji",
     "pandit raghav guru ji ujjain",
     "ujjain puja booking",
+    "acharya raghav guru ji / kalsarp dosh pujan ujjain",
+    "kalsarp dosh pujan ujjain",
   ],
   authors: [{ name: "आचार्य राघव गुरु जी" }],
   creator: "आचार्य राघव गुरु जी",
@@ -110,11 +113,15 @@ const localBusinessJsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
   name: "पंडित पूजन उज्जैन - आचार्य राघव गुरु जी",
-  alternateName: "Acharya Raghav Guru Ji",
+  alternateName: [
+    contactLocation.name,
+    "Acharya Raghav Guru Ji",
+  ],
   image: "https://www.panditpujanujjain.com/panditJi.jpeg",
   url: "https://www.panditpujanujjain.com",
   telephone: "+91-62608-52654",
   priceRange: "₹₹",
+  sameAs: [contactLocation.mapsUrl],
   address: {
     "@type": "PostalAddress",
     streetAddress: "Angareshwar Mahadev Mandir",
