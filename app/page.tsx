@@ -34,7 +34,7 @@ export default function Home() {
           <div className="pujan-container hero-grid">
             <div className="hero-copy">
               <Eyebrow>महाकाल की नगरी से, आपकी आस्था तक</Eyebrow>
-              <p className="hero-kicker">वैदिक पूजन · ज्योतिष · अनुष्ठान</p>
+              <p className="hero-kicker">पंडित पूजन उज्जैन · वैदिक पूजन · ज्योतिष · अनुष्ठान</p>
               <h1>
                 आचार्य राघव
                 <br />
