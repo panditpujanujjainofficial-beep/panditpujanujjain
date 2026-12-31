@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   verification: {
     google: ["f0FES9JZkyPdqxwe3jcmcXfbeOiPn2YLYS9hwXhKfQQ"],
   },
-  title: `पंडित पूजन उज्जैन | ${siteData.name} | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan Ujjain`,
+  title: "Pandit Pujan Ujjain | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan",
   description:
     "15 वर्षों से उज्जैन में M.A. ज्योतिष आचार्य राघव गुरु जी द्वारा कालसर्प पूजन, मंगल पूजा, बगलामुखी हवन, शनि शांति, पितृ पूजन एवं वैदिक अनुष्ठान। संपर्क: +91 62608 52654।",
   keywords: [
@@ -97,7 +97,7 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: `पंडित पूजन उज्जैन | ${siteData.name} | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan Ujjain`,
+    title: "Pandit Pujan Ujjain | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan",
     description:
       "उज्जैन में M.A. ज्योतिष आचार्य राघव गुरु जी द्वारा कालसर्प पूजन, मंगल भात पूजा, बगलामुखी हवन, महामृत्युंजय जप एवं वैदिक अनुष्ठान। संपर्क: +91 62608 52654।",
     url: "/",

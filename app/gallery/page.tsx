@@ -6,7 +6,7 @@ import { GalleryPhotos } from "@/components/pujan/gallery-content";
 import { PujanFooter, PujanHeader } from "@/components/pujan/site-shell";
 
 export const metadata: Metadata = {
-  title: "सभी चित्र | पंडित पूजन उज्जैन | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan Ujjain",
+  title: "पूजन चित्र गैलरी | Pandit Pujan Ujjain",
   description:
     "गुरु जी, वैदिक पूजन, अंगारेश्वर महादेव अभिषेक एवं अनुष्ठानों के सभी उपलब्ध चित्र देखें।",
   keywords: [
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     canonical: "/gallery",
   },
   openGraph: {
-    title: "सभी चित्र | पंडित पूजन उज्जैन | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan Ujjain",
+    title: "पूजन चित्र गैलरी | Pandit Pujan Ujjain",
     description:
       "गुरु जी, वैदिक पूजन, अंगारेश्वर महादेव अभिषेक एवं अनुष्ठानों के सभी उपलब्ध चित्र देखें।",
     url: "/gallery",

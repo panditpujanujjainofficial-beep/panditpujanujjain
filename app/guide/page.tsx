@@ -3,7 +3,7 @@ import { ContentPage } from "@/components/pujan/content-page";
 import { PujaGuide } from "@/components/pujan/puja-guide";
 import { Eyebrow, Preparation } from "@/components/pujan/site-shell";
 export const metadata: Metadata = {
-  title: "पूजन गाइड एवं विषय सूची | आचार्य राघव गुरु जी | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan Ujjain",
+  title: "पूजन गाइड एवं विषय सूची | Pandit Pujan Ujjain",
   description:
     "सभी पूजन की विषय सूची, विधि, सामग्री एवं उज्जैन आने से पहले की तैयारी जानें।",
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     canonical: "/guide",
   },
   openGraph: {
-    title: "पूजन गाइड एवं विषय सूची | आचार्य राघव गुरु जी | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan Ujjain",
+    title: "पूजन गाइड एवं विषय सूची | Pandit Pujan Ujjain",
     description:
       "सभी पूजन की विषय सूची, विधि, सामग्री एवं उज्जैन आने से पहले की तैयारी जानें।",
     url: "/guide",

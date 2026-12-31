@@ -16,7 +16,7 @@ export async function generateMetadata({params}:Props):Promise<Metadata> {
   const current=pujas.find(p=>p.id===slug);
   if (!current) return { title: "पूजन नहीं मिला" };
   return {
-    title: `${current.title} उज्जैन | आचार्य राघव गुरु जी | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan Ujjain`,
+    title: `${current.title} उज्जैन | Pandit Pujan Ujjain`,
     description: `${current.title} उज्जैन - ${current.description} वैदिक विधि से आचार्य राघव गुरु जी द्वारा संपन्न। संपर्क: +91 62608 52654।`,
     keywords: [
       current.title,
@@ -41,7 +41,7 @@ export async function generateMetadata({params}:Props):Promise<Metadata> {
       canonical: `/pujan/${slug}`,
     },
     openGraph: {
-      title: `${current.title} उज्जैन | आचार्य राघव गुरु जी | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan Ujjain`,
+      title: `${current.title} उज्जैन | Pandit Pujan Ujjain`,
       description: current.description,
       url: `/pujan/${slug}`,
       type: "article",
