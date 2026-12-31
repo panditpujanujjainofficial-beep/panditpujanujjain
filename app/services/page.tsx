@@ -6,7 +6,7 @@ import { ContentPage } from "@/components/pujan/content-page";
 import { PujaExplanation } from "@/components/pujan/puja-catalog";
 
 export const metadata: Metadata = {
-  title: "पूजा सेवाएँ | आचार्य राघव गुरु जी – उज्जैन",
+  title: "पूजा सेवाएँ | आचार्य राघव गुरु जी – उज्जैन | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan Ujjain",
   description:
     "कालसर्प, मंगल पूजन, महामृत्युंजय जप, बगलामुखी हवन सहित उज्जैन में सभी 17 पूजन एवं अनुष्ठानों की जानकारी।",
   keywords: [
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     canonical: "/services",
   },
   openGraph: {
-    title: "पूजा सेवाएँ एवं अनुष्ठान | आचार्य राघव गुरु जी – उज्जैन",
+    title: "पूजा सेवाएँ एवं अनुष्ठान | आचार्य राघव गुरु जी – उज्जैन | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan Ujjain",
     description:
       "कालसर्प, मंगल पूजन, महामृत्युंजय जप, बगलामुखी हवन सहित उज्जैन में सभी 17 पूजन एवं अनुष्ठानों की जानकारी।",
     url: "/services",

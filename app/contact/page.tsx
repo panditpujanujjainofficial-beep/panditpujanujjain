@@ -3,7 +3,7 @@ import { ContentPage } from "@/components/pujan/content-page";
 import { ContactSection } from "@/components/pujan/contact-section";
 import { Preparation } from "@/components/pujan/site-shell";
 export const metadata: Metadata = {
-  title: "संपर्क एवं पूजन परामर्श | आचार्य राघव गुरु जी",
+  title: "संपर्क एवं पूजन परामर्श | आचार्य राघव गुरु जी | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan Ujjain",
   description:
     "उज्जैन में पूजन एवं ज्योतिष परामर्श के लिए आचार्य राघव गुरु जी से संपर्क करें: +91 62608 52654।",
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     canonical: "/contact",
   },
   openGraph: {
-    title: "संपर्क एवं पूजन परामर्श | आचार्य राघव गुरु जी",
+    title: "संपर्क एवं पूजन परामर्श | आचार्य राघव गुरु जी | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan Ujjain",
     description:
       "उज्जैन में पूजन एवं ज्योतिष परामर्श के लिए आचार्य राघव गुरु जी से संपर्क करें: +91 62608 52654।",
     url: "/contact",

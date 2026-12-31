@@ -6,7 +6,7 @@ import { ContentPage } from "@/components/pujan/content-page";
 import { Eyebrow } from "@/components/pujan/site-shell";
 
 export const metadata: Metadata = {
-  title: "गुरु जी का परिचय | M.A. ज्योतिष आचार्य राघव गुरु जी",
+  title: "गुरु जी का परिचय | M.A. ज्योतिष आचार्य राघव गुरु जी | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan Ujjain",
   description:
     "आचार्य राघव गुरु जी, M.A. ज्योतिष आचार्य — उज्जैन में 15 वर्षों से वैदिक पूजा-पाठ, ज्योतिष एवं धार्मिक अनुष्ठानों में समर्पित।",
   keywords: [
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     canonical: "/about",
   },
   openGraph: {
-    title: "गुरु जी का परिचय | M.A. ज्योतिष आचार्य राघव गुरु जी",
+    title: "गुरु जी का परिचय | M.A. ज्योतिष आचार्य राघव गुरु जी | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan Ujjain",
     description:
       "आचार्य राघव गुरु जी, M.A. ज्योतिष आचार्य — उज्जैन में 15 वर्षों से वैदिक पूजा-पाठ, ज्योतिष एवं धार्मिक अनुष्ठानों में समर्पित।",
     url: "/about",

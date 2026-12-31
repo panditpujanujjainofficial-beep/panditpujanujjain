@@ -3,7 +3,7 @@ import { BlogPosts } from "@/components/pujan/blog-posts";
 import { ContentPage } from "@/components/pujan/content-page";
 
 export const metadata: Metadata = {
-  title: "पूजन एवं ज्योतिष ब्लॉग | आचार्य राघव गुरु जी – उज्जैन",
+  title: "पूजन एवं ज्योतिष ब्लॉग | आचार्य राघव गुरु जी – उज्जैन | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan Ujjain",
   description:
     "पूजा-पाठ, वैदिक परंपराओं, ज्योतिष एवं उज्जैन से जुड़े पंडित पूजन उज्जैन के नवीनतम Medium लेख पढ़ें।",
   keywords: [
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     canonical: "/blog",
   },
   openGraph: {
-    title: "पूजन एवं ज्योतिष ब्लॉग | आचार्य राघव गुरु जी – उज्जैन",
+    title: "पूजन एवं ज्योतिष ब्लॉग | आचार्य राघव गुरु जी – उज्जैन | Acharya Raghav Guru Ji - Kalsarp Dosh Pujan Ujjain",
     description:
       "पूजा-पाठ, वैदिक परंपराओं, ज्योतिष एवं उज्जैन से जुड़े पंडित पूजन उज्जैन के नवीनतम Medium लेख पढ़ें।",
     url: "/blog",
