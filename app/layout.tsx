@@ -14,6 +14,9 @@ export const metadata: Metadata = {
   description:
     "15 वर्षों से उज्जैन में M.A. ज्योतिष आचार्य राघव गुरु जी द्वारा कालसर्प पूजन, मंगल पूजा, बगलामुखी हवन, शनि शांति, पितृ पूजन एवं वैदिक अनुष्ठान। संपर्क: +91 62608 52654।",
   keywords: [
+    "panditpujanujjain",
+    "panditpujanujjain.com",
+    "pandit pujan ujjain",
     // Primary Hindi Keywords
     "उज्जैन में पंडित",
     "उज्जैन के प्रसिद्ध पंडित",
@@ -114,6 +117,9 @@ const localBusinessJsonLd = {
   alternateName: [
     contactLocation.name,
     "Acharya Raghav Guru Ji",
+    "Pandit Pujan Ujjain",
+    "panditpujanujjain",
+    "panditpujanujjain.com",
   ],
   image: "https://www.panditpujanujjain.com/panditJi.jpeg",
   url: "https://www.panditpujanujjain.com",
@@ -131,6 +137,14 @@ const localBusinessJsonLd = {
   areaServed: "Ujjain",
 };
 
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Pandit Pujan Ujjain",
+  alternateName: ["पंडित पूजन उज्जैन", "panditpujanujjain", "panditpujanujjain.com"],
+  url: "https://www.panditpujanujjain.com/",
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
@@ -146,6 +160,10 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{
             __html: JSON.stringify(localBusinessJsonLd),
           }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
         />
         {children}
       </body>
